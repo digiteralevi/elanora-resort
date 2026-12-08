@@ -65,7 +65,7 @@
     };
     const dish = function (i, big) {
       const o = i.o && i.o.length ? i.o : [['', null]];
-      return '<article class="ds' + (big ? ' big' : '') + '" data-id="' + E(i.id) + '" data-q="' + E((i.n + ' ' + (i.d || '') + ' ' + i.cat).toLowerCase()) + '">' + (i.img || big ? '<div class="di">' + img(i.img, i.n, big ? 800 : 480) + '</div>' : '') + '<div class="dt"><h3>' + E(i.n) + '</h3>' + (i.d ? '<p>' + E(i.d) + '</p>' : '') + '<div class="db"><span class="pr">' + o.map(function (x) { return '<span class="nw">' + (x[1] == null ? E(x[2] || 'Ask') : (x[0] ? '<small>' + E(x[0]) + '</small> ' : '') + m(x[1])) + '</span>'; }).join('<i>/</i>') + '</span><button type="button" class="add" data-add="' + E(i.id) + '" aria-label="Add ' + E(i.n) + ' to your tray">Add</button></div></div></article>';
+      return '<article class="ds' + (big ? ' big' : '') + '" data-id="' + E(i.id) + '" data-q="' + E((i.n + ' ' + (i.d || '') + ' ' + i.cat).toLowerCase()) + '">' + (i.img || big ? '<div class="di">' + img(i.img, i.n, big ? 800 : 480) + '</div>' : '') + '<div class="dt"><h3>' + E(i.n) + '</h3>' + (i.d ? '<p>' + E(i.d) + '</p>' : '') + '<div class="db"><span class="pr">' + o.map(function (x) { return '<span class="nw">' + (x[1] == null ? E(x[2] || 'Ask') : (x[0] ? '<small>' + E(x[0]) + '</small> ' : '') + m(x[1])) + '</span>'; }).join(' <i>/</i> ') + '</span><button type="button" class="add" data-add="' + E(i.id) + '" aria-label="Add ' + E(i.n) + ' to your tray">Add</button></div></div></article>';
     };
 
     /* ---- home ---- */
