@@ -1,8 +1,36 @@
 {
   "cleanUrls": true,
-  "functions": { "api/chat.js": { "includeFiles": "api/_kb.json", "maxDuration": 20 } },
+  "functions": {
+    "api/chat.js": {
+      "includeFiles": "api/_kb.json",
+      "maxDuration": 20
+    }
+  },
   "headers": [
-    { "source": "/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] },
-    { "source": "/assets/fonts/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/assets/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/jmacks",
+      "destination": "https://pahinabuilder-suite.vercel.app/onboard.html#d=eyJ2IjoxLCJpZCI6ImptYWNrczIwMjYxMjA4IiwibiI6InJlc29ydCIsImIiOiJKTUFDS1MgUmVzb3J0IEhvdGVsIGFuZCBSZXN0YXVyYW50IiwibyI6IiIsInZhIjoiTGV2aSBvZiBEaWdpdGVyYSBMZXZpIiwiZnJlZSI6MSwidm0iOiJodHRwczovL3d3dy5tZXNzZW5nZXIuY29tL3QvMTE4NDQxNDUxMzYyMzAxLyIsInZlIjoiZGlnaXRlcmFsZXZpQGdtYWlsLmNvbSIsImMiOiIjMWM0ZjllIiwiYzIiOiIjMGExZjQ0IiwicyI6Imh0dHBzOi8vZWxhbm9yYS1yZXNvcnQudmVyY2VsLmFwcCIsInNpIjoiaHR0cHM6Ly9lbGFub3JhLXJlc29ydC52ZXJjZWwuYXBwL2Fzc2V0cy9wcmV2aWV3LmpwZyIsIngiOlsiV2hpY2ggZGFpbHkgdGFza3MgdGFrZSB0aGUgbW9zdCB0aW1lPyAoYW5zd2VyaW5nIHJhdGVzLCBsaXN0aW5nIHJlc2VydmF0aW9ucywgdGFraW5nIGZvb2Qgb3JkZXJzLCBldmVudCBxdW90YXRpb25zKSIsIkZyaWRheSBhbmQgU2F0dXJkYXkgcm9vbSByYXRlcywgaWYgdGhleSBhcmUgZGlmZmVyZW50IiwiTWVudSB3aXRoIHByaWNlcyAob3Igc2VuZCBwaG90b3Mgb2YgeW91ciBtZW51KSIsIkV2ZW50IHBhY2thZ2VzOiBwcmljZSBwZXIgZ3Vlc3QgYW5kIHdoYXQgaXMgaW5jbHVkZWQiLCJBZGQtb25zIGd1ZXN0cyBjYW4gYm9vayAoYnJlYWtmYXN0LCBleHRyYSBiZWQsIGVhcmx5IGNoZWNrLWluKSBhbmQgcHJpY2VzIiwiRG93bnBheW1lbnQ6IGhvdyBtdWNoLCBhbmQgd2hpY2ggYWNjb3VudHMgKEdDYXNoLCBNYXlhLCBiYW5rKSIsIldobyBzaG91bGQgZ2V0IHRoZSBhbGVydHMgZm9yIG5ldyBib29raW5ncyBhbmQgb3JkZXJzPyBOYW1lLCBtb2JpbGUgYW5kIGVtYWlsIiwiSG93IHdvdWxkIHlvdSBsaWtlIHRvIHNldHRsZSB0aGUgOSw5ODUgcGVzb3M6IGNhc2gsIGdpZnQgY2VydGlmaWNhdGVzLCBmb29kIG9yIGdvb2RzPyJdfQ",
+      "permanent": false
+    }
   ]
 }
